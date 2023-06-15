@@ -1,0 +1,3 @@
+Feedback and Discussion
+
+This utility was created just to be a convenient tool for everybody interested in command line XSL Transformations using .NET Framework. So enjoy. Any comments, suggestions, help and contributions are greatly appreciated! Feel free to post any comments to the [nxslt Discussion forum](https://web.archive.org/web/20080927173202/http://www.xmllab.net/Forum/tabid/70/forumid/4/scope/threads/Default.aspx).
